@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feedback - HOSFO</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f2f8f2;
+}
+
+header{
+    background:#2e8b57;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#1f6b43;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+.container{
+    width:500px;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+h2{
+    text-align:center;
+    color:#2e8b57;
+    margin-bottom:20px;
+}
+
+label{
+    font-weight:bold;
+}
+
+input,select,textarea{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+textarea{
+    resize:none;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#2e8b57;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1f6b43;
+}
+
+footer{
+    background:#2e8b57;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>HOSFO</h1>
+<p>Student Feedback System</p>
+</header>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="feedback.html">Feedback</a>
+
+</nav>
+
+<div class="container">
+
+<h2>Feedback Form</h2>
+
+<form>
+
+<label>Student Name</label>
+<input type="text" placeholder="Enter Your Name" required>
+
+<label>Student ID</label>
+<input type="text" placeholder="Enter Student ID" required>
+
+<label>Rate Today's Food</label>
+
+<select required>
+
+<option value="">Select Rating</option>
+
+<option>⭐⭐⭐⭐⭐ Excellent</option>
+
+<option>⭐⭐⭐⭐ Good</option>
+
+<option>⭐⭐⭐ Average</option>
+
+<option>⭐⭐ Poor</option>
+
+<option>⭐ Very Poor</option>
+
+</select>
+
+<label>Food Quality</label>
+
+<select>
+
+<option>Excellent</option>
+
+<option>Good</option>
+
+<option>Average</option>
+
+<option>Poor</option>
+
+</select>
+
+<label>Your Suggestions</label>
+
+<textarea rows="5" placeholder="Write your feedback here..." required></textarea>
+
+<button type="submit">
+Submit Feedback
+</button>
+
+</form>
+
+</div>
+
+<footer>
+
+<p>© 2026 HOSFO | BE CSE Mini Project</p>
+
+</footer>
+
+</body>
+</html>

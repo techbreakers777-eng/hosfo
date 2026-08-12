@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us - HOSFO</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4fff4;
+}
+
+header{
+    background:#2e8b57;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#1f6b43;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+.container{
+    width:80%;
+    margin:30px auto;
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+
+.contact-info{
+    width:45%;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+.contact-form{
+    width:50%;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+h2{
+    color:#2e8b57;
+    margin-bottom:20px;
+}
+
+p{
+    margin-bottom:15px;
+    line-height:1.8;
+}
+
+label{
+    font-weight:bold;
+}
+
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+textarea{
+    resize:none;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#2e8b57;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#1f6b43;
+}
+
+footer{
+    background:#2e8b57;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+
+@media(max-width:768px){
+
+.contact-info,
+.contact-form{
+    width:100%;
+    margin-bottom:20px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>HOSFO</h1>
+
+<p>Contact Us</p>
+
+</header>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="attendance.html">Attendance</a>
+<a href="voting.html">Food Voting</a>
+<a href="feedback.html">Feedback</a>
+<a href="dashboard.html">Dashboard</a>
+<a href="contact.html">Contact</a>  
+
+</nav>
+
+<div class="container">
+
+<div class="contact-info">
+
+<h2>Contact Information</h2>
+
+<p><b>🏫 Hostel Name:</b> ABC Engineering College Hostel</p>
+
+<p><b>👨 Principal:</b> Dr. R. Kumar</p>
+
+<p><b>👨 Warden:</b> Mr. S. Rajesh</p>
+
+<p><b>📍 Address:</b><br>
+ABC Engineering College,<br>
+Coimbatore, Tamil Nadu - 641001
+</p>
+
+<p><b>📞 Phone:</b> +91 98765 43210</p>
+
+<p><b>📧 Email:</b> hostel@abccollege.edu.in</p>
+
+</div>
+
+<div class="contact-form">
+
+<h2>Send a Message</h2>
+
+<form>
+
+<label>Your Name</label>
+<input type="text" placeholder="Enter your name" required>
+
+<label>Email</label>
+<input type="email" placeholder="Enter your email" required>
+
+<label>Subject</label>
+<input type="text" placeholder="Enter subject" required>
+
+<label>Message</label>
+<textarea rows="6" placeholder="Write your message..." required></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>© 2026 HOSFO | BE CSE Mini Project</p>
+
+</footer>
+
+</body>
+</html>

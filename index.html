@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Hostel Meals</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f7f4;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     
+        }
+
+        header{
+            background:#2e8b57;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        nav{
+            background:#1f6b43;
+            padding:15px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:15px;
+            font-size:18px;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            color:yellow;
+        }
+
+        .hero{
+            text-align:center;
+            padding:60px;
+            background:white;
+        }
+
+        .hero h1{
+            color:#2e8b57;
+            font-size:42px;
+        }
+
+        .hero p{
+            font-size:20px;
+            margin-top:15px;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:25px;
+            padding:12px 25px;
+            background:#2e8b57;
+            color:white;
+            text-decoration:none;
+            border-radius:8px;
+        }
+
+        .btn:hover{
+            background:#1f6b43;
+        }
+
+        .container{
+            width:90%;
+            margin:auto;
+            padding:40px 0;
+        }
+
+        .cards{
+            display:flex;
+            justify-content:space-between;
+            flex-wrap:wrap;
+        }
+
+        .card{
+            width:22%;
+            background:white;
+            padding:20px;
+            margin-bottom:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.2);
+            text-align:center;
+        }
+
+        .card h3{
+            color:#2e8b57;
+        }
+
+        footer{
+            background:#2e8b57;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:20px;
+        }
+
+        @media(max-width:768px){
+            .card{
+                width:100%;
+            }
+
+            nav a{
+                display:block;
+                margin:10px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>HOSFO</h1>
+    <p>Hostel Attendance | Food Waste Reduction | Food Voting | Feedback System</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="attendance.html">Attendance</a>
+    <a href="voting.html">Food Voting</a>
+    <a href="feedback.html">Feedback</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="contact.html">Contact</a>  
+    <a href="about.html">About</a>
+</nav>
+
+<section class="hero">
+    <h1>Welcome to HOSFO</h1>
+
+    <p>
+        A Hosfo website that helps reduce food wastage,
+        collect meal attendance, allow students to vote for food varieties,
+        and send feedback to the Principal or Warden.
+    </p>
+
+    <a href="login.html" class="btn">Get Started</a>
+</section>
+
+<div class="container">
+
+<h2 style="text-align:center;color:#2e8b57;">Our Features</h2>
+<br>
+
+<div class="cards">
+
+<div class="card">
+<h3>🍽 Meal Attendance</h3>
+<p>Students can mark Breakfast, Lunch and Dinner attendance.</p>
+</div>
+
+<div class="card">
+<h3>🥗 Food Waste</h3>
+<p>Prepare food based on attendance to reduce food wastage.</p>
+</div>
+
+<div class="card">
+<h3>🗳 Food Voting</h3>
+<p>Vote for your favorite food from three menu options.</p>
+</div>
+
+<div class="card">
+<h3>💬 Feedback</h3>
+<p>Send suggestions and feedback directly to the Principal/Warden.</p>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+    <p>© 2026 HOSFO | BE CSE Mini Project</p>
+</footer>
+
+</body>
+</html>

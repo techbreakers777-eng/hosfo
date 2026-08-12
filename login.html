@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Student Login - Smart Hostel Meals</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#e8f5e9;
+}
+
+header{
+    background:#2e8b57;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.container{
+    width:380px;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+h2{
+    text-align:center;
+    color:#2e8b57;
+    margin-bottom:20px;
+}
+
+label{
+    font-weight:bold;
+    display:block;
+    margin-top:10px;
+}
+
+input{
+    width:100%;
+    padding:11px;
+    margin-top:5px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#2e8b57;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1f6b43;
+}
+
+#message{
+    text-align:center;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+.register{
+    text-align:center;
+    margin-top:20px;
+}
+
+.register a{
+    color:#2e8b57;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+footer{
+    background:#2e8b57;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>HOSFO</h1>
+
+<p>Student Login</p>
+
+</header>
+
+
+<div class="container">
+
+<h2>🔐 Login</h2>
+
+
+<form onsubmit="return loginUser()">
+
+
+
+<label>Email ID</label>
+
+<input
+type="email"
+id="email"
+placeholder="Enter Email ID"
+required
+>
+
+
+<label>Password</label>
+
+<input
+type="password"
+id="password"
+placeholder="Enter Password"
+required
+>
+
+
+<button type="submit">
+Login
+</button>
+
+</form>
+
+
+<p id="message"></p>
+
+
+<div class="register">
+
+<p>
+New Student?
+<a href="register.html">Register Here</a>
+</p>
+
+</div>
+
+</div>
+
+
+<footer>
+
+<p>
+© 2026 HOSFO | BE CSE Mini Project
+</p>
+
+</footer>
+
+
+<script>
+
+function loginUser(){
+
+    var studentId =
+        document.getElementById("studentId").value;
+
+    var email =
+        document.getElementById("email").value;
+
+    var password =
+        document.getElementById("password").value;
+
+
+    // Get registered student from localStorage
+
+    var storedStudent =
+        localStorage.getItem("studentData");
+
+
+    // Check whether student is registered
+
+    if(storedStudent === null){
+
+        document.getElementById("message").style.color = "red";
+
+        document.getElementById("message").innerHTML =
+            "No registered student found. Please register first.";
+
+        return false;
+    }
+
+
+    // Convert stored JSON into object
+
+    var student =
+        JSON.parse(storedStudent);
+
+
+    // Verify login details
+
+    if(
+        student.studentId === studentId &&
+        student.email === email &&
+        student.password === password
+    ){
+
+        // Save login status
+
+        localStorage.setItem(
+            "isLoggedIn",
+            "true"
+        );
+
+
+        // Save logged-in student name
+
+        localStorage.setItem(
+            "loggedInStudent",
+            student.name
+        );
+
+
+        alert(
+            "Login Successful! Welcome " +
+            student.name
+        );
+
+
+        // Open dashboard
+
+        window.location.href =
+            "dashboard.html";
+
+
+        return false;
+
+    }
+
+    else{
+
+        document.getElementById("message").style.color = "red";
+
+        document.getElementById("message").innerHTML =
+            "Invalid Student ID, Email or Password.";
+
+        return false;
+    }
+
+}
+
+</script>
+
+</body>
+
+</html>
